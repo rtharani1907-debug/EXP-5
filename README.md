@@ -89,12 +89,12 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line regulation 
 
 <img width="1578" height="817" alt="line tab" src="https://github.com/user-attachments/assets/58695d24-abcf-478f-af35-e52922c21857" />
 
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load regulation
 
 <img width="1373" height="933" alt="load tab" src="https://github.com/user-attachments/assets/fd54087b-4bad-4e79-99d9-e7e4f35d36a8" />
 
